@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Together Since ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:linear-gradient(135deg,#111,#3a0a2a,#111);
+
+font-family:Poppins,sans-serif;
+
+color:white;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+min-height:100vh;
+
+text-align:center;
+
+padding:30px;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+padding:50px;
+
+border-radius:25px;
+
+width:90%;
+
+max-width:800px;
+
+box-shadow:0 0 30px rgba(255,105,180,.3);
+
+}
+
+h1{
+
+font-family:'Dancing Script',cursive;
+
+font-size:60px;
+
+color:#ff7ab6;
+
+margin-bottom:25px;
+
+}
+
+#timer{
+
+font-size:30px;
+
+line-height:60px;
+
+margin:40px 0;
+
+font-weight:bold;
+
+}
+
+button{
+
+padding:16px 40px;
+
+border:none;
+
+border-radius:40px;
+
+background:#ff4d88;
+
+color:white;
+
+font-size:20px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+background:#ff0066;
+
+transform:scale(1.05);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>❤️ Together Since ❤️</h1>
+
+<p>9 February 2019</p>
+
+<div id="timer"></div>
+
+<p>
+
+Every second with you has been a beautiful memory.
+
+Thank you for being my Janna.
+
+❤️
+
+</p>
+
+<br>
+
+<button onclick="location.href='gallery.html'">
+
+Next ❤️
+
+</button>
+
+</div>
+
+<script>
+
+const startDate = new Date("2019-02-09T00:00:00");
+
+function updateTimer(){
+
+const now = new Date();
+
+let diff = now - startDate;
+
+let days = Math.floor(diff / (1000*60*60*24));
+
+let years = Math.floor(days/365);
+
+days = days % 365;
+
+let hours = now.getHours();
+
+let minutes = now.getMinutes();
+
+let seconds = now.getSeconds();
+
+document.getElementById("timer").innerHTML =
+
+years + " Years ❤️<br>" +
+
+days + " Days ❤️<br>" +
+
+hours + " Hours ❤️<br>" +
+
+minutes + " Minutes ❤️<br>" +
+
+seconds + " Seconds";
+
+}
+
+setInterval(updateTimer,1000);
+
+updateTimer();
+
+</script>
+
+</body>
+</html>
